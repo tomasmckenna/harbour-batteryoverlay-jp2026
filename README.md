@@ -6,14 +6,13 @@ Battery Overlay draws a thin, touch-through battery gauge along a screen edge. O
 
 This is a community adaptation of [CODeRUS’s Battery Overlay](https://github.com/CODeRUS/harbour-batteryoverlay). The JP26 release number starts at v0.1. The package keeps the original name and version so users of earlier test builds can upgrade in place.
 
-## Around the notch
+## Screenshots
 
-![Green battery bar following the notch with a red remainder and pale charge-limit segment](screenshots/normal.png)
+| Normal | Charging |
+|:---:|:---:|
+| [![Green battery bar following the notch above a playlist](screenshots/normal.png)](screenshots/normal.png?raw=true) | [![Cyan battery bar following the notch above the music player](screenshots/charging.png)](screenshots/charging.png?raw=true) |
 
-![Cyan charging bar following the notch with a blue remainder and pale charge-limit segment](screenshots/charging.png)
-
-These screenshot details simulate the phone’s black camera cutout. Sailfish screenshots capture the coloured fill behind it. The first example shows the normal palette and the second shows charging.
-
+Select either screenshot to view it at full resolution (1032 × 2272). Both previews simulate the black camera cutout because Sailfish captures the coloured fill behind it.
 
 ## Install
 
