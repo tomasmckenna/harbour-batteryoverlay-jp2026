@@ -13,8 +13,7 @@ This is a community adaptation of [CODeRUS’s Battery Overlay](https://github.c
   <a href="screenshots/player-full.png?raw=true"><img src="screenshots/player-full.png" width="265" alt="Full music player screen with the cyan charging bar around the notch"></a>
 </p>
 
-The playlist shows the normal battery colours. The music player shows the charging colours. Both previews simulate the black camera cutout. Select either screen for the full 1032 × 2272 image.
-
+Left shows the default battery colours. Right shows default charging colours. Both previews simulate the black camera cutout.
 ## Install
 
 1. Download [`harbour-batteryoverlay-0.2.7-19.aarch64.rpm`](https://github.com/tomasmckenna/harbour-batteryoverlay-jp2026/releases/download/v0.1/harbour-batteryoverlay-0.2.7-19.aarch64.rpm) to the phone.
@@ -45,4 +44,6 @@ The script uses the community image `coderus/sailfishos-platform-sdk:5.0.0.43`.
 - JP26 adaptation — **vibe coded for the jp26 by Beethoven**
 - Original color selector — **kimmoli**
 
-The About page retains the original PayPal link. Donations go to Coderus. The upstream RPM spec lists the license as WTFPL.
+## Related
+https://github.com/tomasmckenna/flatbat 
+A similar app for Arch ^^
