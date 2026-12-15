@@ -8,11 +8,12 @@ This is a community adaptation of [CODeRUS’s Battery Overlay](https://github.c
 
 ## Screenshots
 
-| Normal | Charging |
-|:---:|:---:|
-| [![Green battery bar following the notch above a playlist](screenshots/normal.png)](screenshots/normal.png?raw=true) | [![Cyan battery bar following the notch above the music player](screenshots/charging.png)](screenshots/charging.png?raw=true) |
+<p align="center">
+  <a href="screenshots/playlist-full.png?raw=true"><img src="screenshots/playlist-full.png" width="265" alt="Full playlist screen with the green battery bar around the notch"></a>
+  <a href="screenshots/player-full.png?raw=true"><img src="screenshots/player-full.png" width="265" alt="Full music player screen with the cyan charging bar around the notch"></a>
+</p>
 
-Select either screenshot to view it at full resolution (1032 × 2272).
+The playlist shows the normal battery colours. The music player shows the charging colours. Both previews simulate the black camera cutout. Select either screen for the full 1032 × 2272 image.
 
 ## Install
 
