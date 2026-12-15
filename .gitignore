@@ -30,3 +30,8 @@ Makefile*
 #QtCtreator Qml
 *.qmlproject.user
 *.qmlproject.user.*
+
+# Local metadata and release artifacts
+.DS_Store
+/RPMS/
+/release/
