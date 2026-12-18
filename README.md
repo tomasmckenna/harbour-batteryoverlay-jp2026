@@ -6,7 +6,7 @@
 
 Battery Overlay draws a thin, touch-through battery gauge along a screen edge. On the Jolla Phone 2026, the top bar can follow the camera notch. It can also show the unused range above the charging limit set in Sailfish.
 
-https://github.com/tomasmckenna/harbour-batteryoverlay-jp2026/releases/download/v0.1/harbour-batteryoverlay-0.2.7-19.aarch64.rpm
+https://github.com/tomasmckenna/harbour-batteryoverlay-jp2026/releases/download/v0.2.7-20/harbour-batteryoverlay-0.2.7-20.aarch64.rpm
 
 This is a community adaptation of [CODeRUS’s Battery Overlay](https://github.com/CODeRUS/harbour-batteryoverlay). 
 
