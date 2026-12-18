@@ -1,6 +1,8 @@
 # Battery Overlay for the Jolla Phone 2026
 
-**JP26 v0.1** · Sailfish OS · ARM64 · RPM `0.2.7-19`
+**JP26 v0.1 (published)** · Sailfish OS · ARM64 · RPM `0.2.7-19`
+
+**JP26 startup fix** — If RPM 0.2.7-19 fails to load because ContextKit is missing, build RPM 0.2.7-20 with `./build-jp2026.sh` and install the package from `RPMS/`.
 
 Battery Overlay draws a thin, touch-through battery gauge along a screen edge. On the Jolla Phone 2026, the top bar can follow the camera notch. It can also show the unused range above the charging limit set in Sailfish.
 
@@ -31,7 +33,7 @@ The app uses the same package name and settings path as the original. Installing
 - Set **Fixed orientation** to **top** and enable **Follow notch**. Increase **Notch side trim** to move both bends inward. Increase **Notch bottom trim** to raise the bottom of the curve. Side trim now covers 0–60 px and bottom trim covers 0–20 px. New installs start at 24 px and 2 px respectively. 
 - Enable **Show charging limit** and choose an **Above-limit color**. At 75% charge with an 85% limit, the first 75% shows the charge, the next 10% shows available capacity, and the final 15% uses the third color. Change the limit in Sailfish battery settings.
 - Set **Show at or below** to 100% to keep the bar visible, or 30% to show it only at 30% and below.
-- Enable **Different colors for charging status** to change the palette during active charging. 
+- Enable **Different colors for charging status** to use charging colors when the charger is connected below the system limit (RPM 0.2.7-20 onward).
 
 ## Build from source
 

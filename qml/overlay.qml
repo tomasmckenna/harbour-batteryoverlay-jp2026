@@ -2,8 +2,7 @@
 import QtQuick 2.1
 // Silica supplies the physical screen geometry, colors and prompt controls.
 import Sailfish.Silica 1.0
-// ContextKit delivers battery changes without an application polling loop.
-import org.freedesktop.contextkit 1.0
+import org.nemomobile.systemsettings 1.0
 // Qt Sensors supplies orientation readings when automatic rotation is enabled.
 import QtSensors 5.0
 // Load the local bar and charging limit components.
@@ -348,24 +347,10 @@ Item {
     // Expose battery data through a small object used by the color and visibility bindings.
     QtObject {
         id: battery
-        // Start with an empty bar while waiting for the first percentage.
-        property int chargePercentage: 0
-        // ContextKit's legacy IsCharging can stay false even during charging.
-        readonly property bool isCharging: chargingState.value === "charging"
-    }
-
-    // Subscribe to the actual charge rather than deriving it from the charging limit.
-    ContextProperty {
-        id: batteryChargePercentageContextProperty
-        key: "Battery.ChargePercentage"
-        // An update moves the color boundary and rechecks visibility.
-        onValueChanged: battery.chargePercentage = value
-    }
-
-    // The string distinguishes active charging from a cable connected at the limit.
-    ContextProperty {
-        id: chargingState
-        key: "Battery.ChargingState"
+        readonly property int chargePercentage: chargeLimit.chargePercentage
+        // Infer charging from the cable and the system limit, even when the limit is hidden.
+        readonly property bool isCharging: chargeLimit.chargerStatus === BatteryStatus.Connected
+                                           && chargePercentage < chargeLimit.maximum
     }
 
     // Use fallback values until the configuration objects are available.

@@ -1,8 +1,13 @@
 # Battery Overlay changes for the Jolla Phone 2026
 
+## RPM 0.2.7-20 · 18 December 2026
+
+- Fixed startup on phones without ContextKit by reading the percentage and charger status from the existing BatteryStatus object.
+- Charging colors now indicate a connected charger below the configured maximum. They may also appear while charging is paused below that level.
+
 ## JP26 v0.1 · 15 December 2026
 
-The current JP26 build is **harbour-batteryoverlay-0.2.7-19.aarch64.rpm**. It is based on [CODeRUS’s original 0.2.7 application](https://github.com/CODeRUS/harbour-batteryoverlay). The About page shows the original application version. The final number in the RPM filename identifies the package revision.
+The v0.1 build was **harbour-batteryoverlay-0.2.7-19.aarch64.rpm**. It is based on [CODeRUS’s original 0.2.7 application](https://github.com/CODeRUS/harbour-batteryoverlay). The About page shows the original application version. The final number in the RPM filename identifies the package revision.
 
 ### Display and camera cutout
 

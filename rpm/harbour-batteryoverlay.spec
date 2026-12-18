@@ -9,7 +9,7 @@ Name:       harbour-batteryoverlay
 %{?qtc_builddir:%define _builddir %qtc_builddir}
 Summary:    Battery overlay
 Version:    0.2.7
-Release:    19
+Release:    20
 Group:      Qt/Qt
 License:    WTFPL
 URL:        https://github.com/CODeRUS/harbour-batteryoverlay
@@ -78,6 +78,9 @@ ln -s ../%{name}.service "$unitdir/user-session.target.wants/%{name}.service"
 # << files
 
 %changelog
+* Fri Dec 18 2026 Battery Overlay contributors - 0.2.7-20
+- Use BatteryStatus so the overlay loads on JP26 without ContextKit.
+
 * Tue Dec 15 2026 Battery Overlay contributors - 0.2.7-19
 - Add a per-user automatic startup switch and package the login service.
 
